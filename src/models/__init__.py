@@ -1,0 +1,1 @@
+from src.models.models import Ride, ride_from_row, ride_serializer, ride_deserializer
